@@ -10,3 +10,6 @@ def read():
 def create():
  return{"message":"To Create the items"}
  
+@app.post ("to create") 
+def ToCreate():
+    return {"message":"To Create the items"}
